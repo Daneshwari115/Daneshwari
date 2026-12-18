@@ -1,0 +1,13 @@
+body{
+    background-color: aqua;
+}
+p{
+    color: darkgreen;
+}
+h1{
+    font-weight: bold;
+    color: coral;
+    text-align: center;
+    text-decoration: underline;
+}
+
